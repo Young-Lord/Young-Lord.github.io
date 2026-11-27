@@ -52,6 +52,7 @@ a11y（无障碍）与i18n（国际化）推动者，向本站使用的评论系
 
 双向：
 
+- [1_LARA 的一隅](https://1-LARA.github.io)：重要的人🥰
 - [某猫](https://qmqaq.top)：Aw.Cat (写QQ机器人的) (Arcaea-Infinity)
 - [BsBlog](https://blog.bsdayo.moe/): 怎么会是呢？<del>很喜欢一句话：域名可出售</del> (写QQ机器人的，全栈) (Arcaea-Infinity)
 - [yllhwa's blog](https://blog.yllhwa.com/)：一位华中科大学网络空间安全的大神，博客也写得比我好多了 (QQBackup)
@@ -127,8 +128,9 @@ function ad_switch() {
 
 - [x] YubiKey 5 NFC 或 [CanoKey Pigeon](https://item.taobao.com/item.htm?id=664914723920)
 - [x] Wallpaper Engine
+- [x] 古明地恋/爱丽丝 fumo
 - [ ] [蓬莱人形　～ Dolls in Pseudo Paradise.](https://touhou.review/%E8%93%AC%E8%8E%B1%E4%BA%BA%E5%BD%A2) CD
-- [ ] 古明地恋/爱丽丝 fumo
+- [ ] Cristierra CD （已高攀不起……）
 - [ ] 树莓派/菠萝派 或类似的设备
 - [ ] Oculus Quest 3
 
